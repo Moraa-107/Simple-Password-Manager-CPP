@@ -10,7 +10,6 @@ private:
     string password;
 
 public:
-    // Default constructor لازم عشان Array
     Credential() : website(""), username(""), password("") {}
 
     Credential(string web_s, string us_name, string pass)
@@ -39,7 +38,6 @@ private:
     int count;
 
 public:
-    // Initialize count
     PasswordManager() : count(0) {}
 
     void addCredential(string w, string u, string p)
@@ -189,3 +187,4 @@ int main()
 
     return 0;
 }
+
